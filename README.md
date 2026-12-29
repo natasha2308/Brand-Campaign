@@ -12,9 +12,18 @@ An independent campaign proposal for Louis Vuitton, built around one question: c
 - A campaign built around a letter from the maker
 - A 2027 pilot plan with checks before each step
 
-Budget shares, targets, cities and dates are my own assumptions. LVMH doesn't report Louis Vuitton's results separately. The still life on the cover is AI-generated.
+Budget shares, targets, cities and dates are my own assumptions. LVMH doesn't report Louis Vuitton's results separately.
 
 ![Cover](slides/01-cover.jpg)
+
+## Image credits
+
+- Canvas prints chart: Bagaholic (lvbagaholic.com)
+- Vintage advertisement: Saks Fifth Avenue
+- Cutter photograph: photographer unknown
+- Tools still life: AI-generated
+
+These images belong to their owners and appear here for study only.
 
 ## Sources
 
